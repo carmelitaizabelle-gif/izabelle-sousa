@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Entre páginas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>📚entre páginas </h1>
+    <p>Resenhas sinceras, notas e sentimentos reais</p>
+  </header>
+
+  <main>
+    <section class="resenha">
+      <h2>📖 Melhor do que nos Filmes — Lynn Painter</h2>
+      <p class="nota">⭐ 4,5 / 5</p>
+
+      <h3>🧠 Sobre o que é</h3>
+      <p>
+        Uma comédia romântica sobre crescer, lidar com expectativas
+        e descobrir que a vida não segue roteiro de filme.
+      </p>
+
+      <h3>💭 O que eu senti lendo</h3>
+      <p>
+        Leitura leve, engraçada e confortável. Me senti abraçada em vários momentos.
+      </p>
+
+      <h3>👀 Recomendo pra quem?</h3>
+      <p>
+        Quem ama romance jovem, referências de filmes e histórias fofas.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito com 💜 por Izabelle Carmelita</p>
+  </footer>
+
+</body>
+</html>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f4f4f4;
+  color: #333;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #6c63ff;
+  color: white;
+  text-align: center;
+  padding: 2rem;
+}
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.resenha {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+.resenha h2 {
+  margin-bottom: 0.5rem;
+}
+
+.nota {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.resenha h3 {
+  margin-top: 1rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: #666;
+}
